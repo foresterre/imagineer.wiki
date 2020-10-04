@@ -4,4 +4,4 @@ This wiki will contain a few resources which can be useful for **contributing** 
 
 **Table of contents**
 
-[Impl: Add a new operation](impl_operation_steps.md)
+[Impl: Add a new operation](Contributor-guide:-implement-a-new-image-operation)
