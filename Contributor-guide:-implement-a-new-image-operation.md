@@ -1,10 +1,16 @@
-*page version: v2020.12.21-r0*
+*page version: v2020.12.21-r1*
 
 # Contributor guide: implement a new image operation
 
 Thank you for taking the time to look into adding a new image operation! I've added some ideas on how to implement it below. If there are questions, always feel free to ask!
 
 The mentioned PR's are suggestions; feel free to use a different amount of PR's, if you believe it could be cleaner.
+
+The suggested implementation guide consists of 3 steps:
+* Add the image operation to the operation abstract library (called sic_image_engine)
+* Add the operation to the cli_ops parser, which is used by people using cli ops as cli arguments directly (e.g. the cli option `sic --blur 1`)
+* Add the operation to the Pest parser, which is used by people which use the sic script with `sic --apply-operations <ops>` 
+
 
 **PR 1:**
 
