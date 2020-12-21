@@ -1,8 +1,10 @@
-*page version: v2020.10.04-r0*
+*page version: v2020.12.21-r0*
 
 # Contributor guide: implement a new image operation
 
-Thank you for taking the time to look into adding a new image operation!I've added some ideas on how to implement it below. If there are questions, always feel free to ask!
+Thank you for taking the time to look into adding a new image operation! I've added some ideas on how to implement it below. If there are questions, always feel free to ask!
+
+The mentioned PR's are suggestions; feel free to use a different amount of PR's, if you believe it could be cleaner.
 
 **PR 1:**
 
